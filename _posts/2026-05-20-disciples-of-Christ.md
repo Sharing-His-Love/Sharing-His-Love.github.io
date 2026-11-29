@@ -4,6 +4,8 @@ subtitle: Who is a disciple of Jesus Christ?
 tags:
   - studyinsights
 image: christ-healing-man
+image_contributor: The Church of Jesus Christ of Latter-day Saints
+contributor_link: https://uk.churchofjesuschrist.org/getting-to-know-our-savior-jesus-christ
 date: 2026-05-20 15:08
 updated: 2026-11-29 15:39
 ---
