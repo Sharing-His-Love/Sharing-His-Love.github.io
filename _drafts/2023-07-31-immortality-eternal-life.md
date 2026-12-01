@@ -1,7 +1,11 @@
 ---
 title: Immortality and Eternal Life
-subtitle: What is mercy and what does it mean for me?
-tags: [Jesus, mercy, charity, compassion, Book of Mormon]
+tags:
+  - Jesus
+  - mercy
+  - charity
+  - compassion
+  - Book of Mormon
 image: mercy
 image_contributor: The Church of Jesus Christ of Latter-day Saints
 contributor_link: https://churchofjesuschrist.org/
