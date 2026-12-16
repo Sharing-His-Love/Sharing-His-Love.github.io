@@ -2,7 +2,7 @@
 // is verified as a GitHub collaborator with push access to Sharing-His-Love/Sharing-His-Love.github.io.
 // Uses a server-signed read-only display badge so it works even when browsers block third-party cookies.
 (function () {
-  var ADMIN_APP_URL = 'https://blog-editor-674737249940.us-east1.run.app';
+  var ADMIN_APP_URL = 'https://sharing-his-love-adm.ai.studio/';
   var OWNER = 'Sharing-His-Love';
   var REPO = 'Sharing-His-Love.github.io';
   var BADGE_STORAGE_KEY = 'shl_editor_badge_v1';
